@@ -86,7 +86,7 @@ export default function HomePage() {
 <div className="lg:col-span-6 relative">
 <div className="relative rounded-2xl p-2.5 bg-[#10192D] border border-[#1E293B] shadow-[0_24px_64px_rgba(0,85,253,0.22)]">
 <div className="relative rounded-xl overflow-hidden bg-[#0B1220]">
-<img alt="CYNEXIS local neural voice pipeline acoustic core" className="w-full h-auto object-cover rounded-xl" src="https://lh3.googleusercontent.com/aida/ALJJyrBJJiup3Unc2iLjHLIHtYP4dg08onWguRIL0Bk5loYRBB0qHLNXrcIwNM8RaZpTxbKKqbpUixOIB8Tt_Qvudbgv1rqOxKrGOeBsv6SKjYOiQMUfr5ZZVHPFLrO455o1c2sxtXw2KFSn1-kE2u6jlafMO7jVlzoYd16yrRQAFxfA9lmQSrJ9Ri0RlRmbq8Rwkge9VvCTiaZxFLc0OmdpSyR2ey6JgHGAe_sUbkP37R2OawD8K2u8bxZattM"/>
+<img alt="CYNEXIS local neural voice pipeline acoustic core" className="w-full h-auto object-cover rounded-xl" src="/images/hero-neural-pipeline.png"/>
 <div className="absolute bottom-4 left-4 right-4 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#1E293B] shadow-[0_8px_24px_rgba(0,0,0,0.4)] px-4 py-3 flex items-center justify-between gap-4">
 <div className="flex items-center gap-3">
 <div className="w-9 h-9 rounded-lg bg-[#0055FD]/20 border border-[#0055FD]/40 flex items-center justify-center text-[#60A5FA]">
@@ -239,7 +239,7 @@ export default function HomePage() {
 <div className="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 no-scrollbar" id="engines-track">
 <div className="group w-[350px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_16px_40px_rgba(0,85,253,0.22)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Faster-Whisper speech recognition 3D acoustic core" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDffSxmkhTytidRJT4AbnFPHT0iuNtR4slxvguVGBGfsiLPQpZydbzuiFdyo6F13EzGnatfYFiHz7H25G_L42WCEY6ACbA5jZRqS8IO0iC-pJYphoT29c1oTBmaq8fjlBbq1NrZolsPlVWpEGEGOJimapI36G2hOa0yXVYfgixr3StZH7CYl3bPexV9RFr1bHv8oX-v7PF86PPkXvD5zYM9H9UkeJdYgUnhJQrcKKVZIxWvW1arKOTWkh5PVdU"/>
+<img alt="Faster-Whisper speech recognition 3D acoustic core" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/engine-whisper.png"/>
 <div className="absolute top-3.5 left-3.5 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 flex items-center justify-center text-[#60A5FA] shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path></svg>
 </div>
@@ -252,7 +252,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[350px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_16px_40px_rgba(0,85,253,0.22)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Intent routing neural pathways 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCHFowy_YvztlvuZiRenrArJc5gNVdE6VR_TA-2lMBq5CDF2XL4t2YtNbWUdgCDX_E1kEQfm0dYS1UCDHFCQQwv3iz5oQLqD3TNnxc6xj4tG_QwfdhEXuTEH7gogrWDsckoPcRTJif9zyq7pX6pNlTwDmPBatffjBFnwycLeIga9bxEAffRPouhHsXjIVrhRGySzkB-n6eiVkL8fdhSXldq-dH7OBqprjxzHhc091uqnIe3hcmPEQ3jPDgmDUo"/>
+<img alt="Intent routing neural pathways 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/engine-intent-router.png"/>
 <div className="absolute top-3.5 left-3.5 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 flex items-center justify-center text-[#60A5FA] shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" x2="6" y1="9" y2="21"></line></svg>
 </div>
@@ -265,7 +265,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[350px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#818CF8]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_16px_40px_rgba(79,70,229,0.22)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Local LLM crystal neural processor 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCmTP_oaHxfbN0xezMU9h-xj3EFgcj6o1EP5F5HRP6fshq7wZhnblr0Tk-g1A5SchIxLkac79yxwGf8vPWkTukScqLBhl8jjdntdnxSepw_vrZmjb1Mky6aLargbBwsPdZIsnzk7qTP7dOzDVg1FuCHzat9OIcLZnfq7x4ur3AUKUZDNK1CP9dF7d0kspShXu55l6t32bdIm3dgnXUyOIXgKhnX3szEwg7Id3fh5ZSVyQd6faTEZisRWA"/>
+<img alt="Local LLM crystal neural processor 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/engine-local-llm.png"/>
 <div className="absolute top-3.5 left-3.5 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#818CF8]/40 flex items-center justify-center text-[#818CF8] shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><rect height="16" rx="2" width="16" x="4" y="4"></rect><rect height="6" width="6" x="9" y="9"></rect></svg>
 </div>
@@ -278,7 +278,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[350px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#34D399]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_16px_40px_rgba(5,150,105,0.22)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Kokoro TTS acoustic wave emitter 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrAq9ln19Jh6DXjpY6Rel3HQ0y5k0XO5WGeeRIihBzRq_4Os7XxG0-ceojJkoRg3NSomtKb-XvRAgkLx3qbguTS21UIiP8D7rp1pxg_yWKlf_soJCqJATSVtSpJ88Ct78pUi07Aw5FyXCJ8CpP7K2VtVJghs8V1skzTSxfrjjxCD-XlNsPmKbd-wMjnfJWFNalQ_oXyH4AO0o7AmDL9PkQpIAe0Gwmz0ebL62po0DP4OLsOrzmRPizrbiBw"/>
+<img alt="Kokoro TTS acoustic wave emitter 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/engine-kokoro-tts.png"/>
 <div className="absolute top-3.5 left-3.5 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#34D399]/40 flex items-center justify-center text-[#34D399] shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
 </div>
@@ -337,7 +337,7 @@ export default function HomePage() {
 <div className="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 no-scrollbar" id="features-track">
 <div className="group w-[300px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 hover:bg-[#152038] transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(0,85,253,0.2)] hover:-translate-y-1 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#070B14] border-b border-[#1E293B]">
-<img alt="Voice-based interaction wireless microphone orb 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDEaeivfTvrzeVJu4zQ2P-fU3092pJFJsGBM-ZlyRfYfTUX72Jg4vahxgqR62azg40Rn4s3sm63MNuNIL65BMK7DadoJ7r6YNzFtZflng0-ELzdxF_Xg1MB9NxKCJsj0s0Mo-LbQNHlk7oQ9FyhU-DA2TUwylw4v3-qgD8VlIVZ9kAys_FZxw3HBzb7c6NajefWQpx4mr7htWA3y7TvW_k-eCJL53E6A2W2VM0QInxMXb2JYGD7mVZIib4ZwVXJ8iOGu1Pit6cotyOG"/>
+<img alt="Voice-based interaction wireless microphone orb 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/feature-voice-interaction.png"/>
 <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 text-[#60A5FA] flex items-center justify-center shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path></svg>
 </div>
@@ -349,7 +349,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[300px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 hover:bg-[#152038] transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(0,85,253,0.2)] hover:-translate-y-1 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#070B14] border-b border-[#1E293B]">
-<img alt="Conversational AI glass dialogue spheres 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrAeqm_ixYfBkDPuVd-01GZukqW1RYklxxlftmoiOMAofOpIoIYHEYjoAOK8VxqM-xB4XrfNxLtQzXP5B__7kW31jWMduGhUg8RTjAf5qWtmxPfQaHV_ToJBWSWrAhYRCeQLj9ivlAAVUMX1FfzIXhmL-ctN_GdN_nQGARfmB2ufHbXE87ZYXTiIhtH9tC5O6A5cuu1JVoTC6OHt02tIRA9ydFy3PaQ4x8OphpnE0fMk5ShJHA70APaBSY7-nzljPUBkWyUpR7YYhMw"/>
+<img alt="Conversational AI glass dialogue spheres 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/feature-conversational-ai.png"/>
 <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 text-[#60A5FA] flex items-center justify-center shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
 </div>
@@ -361,7 +361,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[300px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#818CF8]/70 hover:bg-[#152038] transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(79,70,229,0.2)] hover:-translate-y-1 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#070B14] border-b border-[#1E293B]">
-<img alt="Robotic arm responding to acoustic voice commands 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCXZlNoXQSS1rWDCY1Fst-W8Ydp4MF4TuMy7RgHpzs7pooiWXfnDTR66rNlhkaMdynZAbjbI--Po1qRQfSm5St0WgLlmD60WL79n9jjk-jHwIT3VeQ9llpEZTH3eSDLIk3RSYXevzekuXeiBIblKOBCreCeTbi47FQrflwecrj4Q7CP6Bw8kGolr5D97VQKLF5FatT9KKJb8pTTlD-guEmHhP5f5FVDrkFa2LkFGwyGx36f22htoJULXAPM4W86KwoPiicEECxOfQ"/>
+<img alt="Robotic arm responding to acoustic voice commands 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/feature-robotic-commands.png"/>
 <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#818CF8]/40 text-[#818CF8] flex items-center justify-center shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M12 8V4H8"></path><rect height="12" rx="2" width="16" x="4" y="8"></rect><path d="M2 14h2M20 14h2M15 13v2M9 13v2"></path></svg>
 </div>
@@ -373,7 +373,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[300px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 hover:bg-[#152038] transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(0,85,253,0.2)] hover:-translate-y-1 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#070B14] border-b border-[#1E293B]">
-<img alt="Multiple voice profile crystal prisms 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrAIZ9kmQGgkCxI8_iGFAr7TGk17ou5oSsQ_DppJ-2cjKZ6wGT1fcqZkidljTWN8OoECVCa_9WJXYRCJlkvDL4oen-OgA6GyWXnrbM5o-skCbJwpux1AJ4_3q-IYSlH3RSqIT_7ps19qrmhVz22uU1Doxqd6VKF-6JdJFYSebHNZIzEOPr8469Y8FVF_qHgMYKOUVlOcBvs0OwQULYJECTMc4ZRk4WhtwZYSFJ04Wx1pn-zzkwyJKCTUC0EutZ9OUXQjKn8dgF4v"/>
+<img alt="Multiple voice profile crystal prisms 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/feature-voice-selection.png"/>
 <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 text-[#60A5FA] flex items-center justify-center shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
 </div>
@@ -385,7 +385,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[300px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 hover:bg-[#152038] transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(0,85,253,0.2)] hover:-translate-y-1 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#070B14] border-b border-[#1E293B]">
-<img alt="Adjustable speech speed glass tempo dial 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrBLqNEXw0GepqbH3ipwkzax807DhExdCLy4kT6CNc6INavWy89mXWiGcnBZRp6CJGHGBMheoIWwFnLFbNqycBTIiFhd7XRcbIVBQ35m32EBhInJMFYOUXQUc4acDIw3AFaozQT5UUOWt1Ol_p6X8XfGdVzdymnP17VPlqt1sYWbTp2s-Zmjxr_-kCqjbj_wA58TCEnEK1iFtOwjlr5SQ8F1EMpuRkAkaQ9v_D03C010I5uJWPCmwwg5bL0aLvfIaCDhbn22"/>
+<img alt="Adjustable speech speed glass tempo dial 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/feature-speech-speed.png"/>
 <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 text-[#60A5FA] flex items-center justify-center shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="m12 14 4-4"></path><path d="M3.34 19a10 10 0 1 1 17.32 0"></path></svg>
 </div>
@@ -397,7 +397,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[300px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#818CF8]/70 hover:bg-[#152038] transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(79,70,229,0.2)] hover:-translate-y-1 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#070B14] border-b border-[#1E293B]">
-<img alt="Real-time audio streaming glass equalizer bars 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCD_i76terVMSRD20QIv4EDOA33pavrrVmNmO-mnbPa4rW5KLDFU9A-W-Zi2bwDaYckBDFLU1fTZM45dbmy_dCdvcMKOfUdtL-HiTTvH38d1HG60oMl9-B87vK1U7BmrpofGOg3ynLm52GfLUnU_1CPB28rval-IAttrsiC6DUEFFw6LJw2Do3mJiATM9VF62xf4JFUg-MGzPdDlP9RJQfx3A92rPhoWmwanp-4cpot7n7iHuplg0GI2-NTojE5KsycGYyhkGlH"/>
+<img alt="Real-time audio streaming glass equalizer bars 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/feature-audio-streaming.png"/>
 <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#818CF8]/40 text-[#818CF8] flex items-center justify-center shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M2 10v3M6 6v11M10 3v18M14 8v7M18 5v13M22 10v3"></path></svg>
 </div>
@@ -409,7 +409,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[300px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#34D399]/70 hover:bg-[#152038] transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(5,150,105,0.2)] hover:-translate-y-1 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#070B14] border-b border-[#1E293B]">
-<img alt="Offline speech recognition crystal security shield 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDBpAYBVowj-JudqwY6D3Z21pKC60sea3kFFZsVGe6471uWi8eLWEr9xqtIH6x3USc3S4hFJs0I3Hv1BiHS9byxIOSomj9i6c1IeuLUFDc8J0l-BFEcgzBDFTTXM0fog2X2wToWnuQaLFjZMS66WTraVEfkOWtJkhuK39_z1eZWfNeGC07NihhUxCIUhz7eDXSAUJqgnKxYEoNoCI9gHIlOGAg3lcdMvNhZJwoMRMf5P4UDiWAO5RSgAQwJdDG2TL1flj8"/>
+<img alt="Offline speech recognition crystal security shield 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/feature-offline-recognition.png"/>
 <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#34D399]/40 text-[#34D399] flex items-center justify-center shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
 </div>
@@ -421,7 +421,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[300px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 hover:bg-[#152038] transition-all duration-300 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(0,85,253,0.2)] hover:-translate-y-1 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#070B14] border-b border-[#1E293B]">
-<img alt="Pipeline performance monitoring glass pulse prism 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrB03VWEBTIiV21GHcMpf_tkpdPumnfZBFps8tysdVDYWqKOhML6wvRuthbDsfA_AH2WVoWGXFEBkMaiDev-AkZTzUqwV9wFl8HLBoekDY9OfkbnwRMFvaRO5QbpIOW5JFgwedhbRrPsccfyGlYdPrx-u9DJYts7rVumaygd3b3jfXI0AyppNi1HG7G6trCF1TbcO0N7GP3iirlnWQLzuj3uCiNtTiuIv2gPmE6xRyxQplNOZqO3slCBkQR3zgj442Vu4J6r6hNvec5HvEU"/>
+<img alt="Pipeline performance monitoring glass pulse prism 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/feature-performance-monitoring.png"/>
 <div className="absolute top-3 left-3 w-10 h-10 rounded-xl bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 text-[#60A5FA] flex items-center justify-center shadow-sm">
 <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
 </div>
@@ -484,7 +484,7 @@ export default function HomePage() {
 <div className="flex gap-5 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 no-scrollbar relative" id="workflow-track">
 <div className="group w-[290px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(0,85,253,0.2)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Voice input desktop microphone 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDhX0BFdG6B1TzVZHxfinqwnf7dd6c_dP1jMZwLADlT2ebxySolMqPTaqO_eWAVbPM3y2oJqp_j7L-U-J6aEsndYfI0wPdXVKcBv9uo443fIh4UH2_KxydKn10IXR3OYghNUoeraf6kYwTWFsLl7TASO5NpL12NIkZgiaDl6_FDVyi6XSe_xMkmXL48sQxJ_u7aob-a4TJByImMGUUwV8ftELPc7McrSEARXqa2bmz7_n8n2zkftwTOamd53Sn6BFvB5MRH"/>
+<img alt="Voice input desktop microphone 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/workflow-voice-input.png"/>
 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 font-display text-xs font-bold text-[#60A5FA] shadow-sm">01</span>
 <div className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 text-[#60A5FA] flex items-center justify-center shadow-sm">
 <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path></svg>
@@ -497,7 +497,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[290px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(0,85,253,0.2)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Faster-Whisper speech recognition 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrDffSxmkhTytidRJT4AbnFPHT0iuNtR4slxvguVGBGfsiLPQpZydbzuiFdyo6F13EzGnatfYFiHz7H25G_L42WCEY6ACbA5jZRqS8IO0iC-pJYphoT29c1oTBmaq8fjlBbq1NrZolsPlVWpEGEGOJimapI36G2hOa0yXVYfgixr3StZH7CYl3bPexV9RFr1bHv8oX-v7PF86PPkXvD5zYM9H9UkeJdYgUnhJQrcKKVZIxWvW1arKOTWkh5PVdU"/>
+<img alt="Faster-Whisper speech recognition 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/engine-whisper.png"/>
 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 font-display text-xs font-bold text-[#60A5FA] shadow-sm">02</span>
 <div className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 text-[#60A5FA] flex items-center justify-center shadow-sm">
 <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><path d="M2 10v3M6 6v11M10 3v18M14 8v7M18 5v13M22 10v3"></path></svg>
@@ -510,7 +510,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[290px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#0055FD]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(0,85,253,0.2)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Intent processing neural routing 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCHFowy_YvztlvuZiRenrArJc5gNVdE6VR_TA-2lMBq5CDF2XL4t2YtNbWUdgCDX_E1kEQfm0dYS1UCDHFCQQwv3iz5oQLqD3TNnxc6xj4tG_QwfdhEXuTEH7gogrWDsckoPcRTJif9zyq7pX6pNlTwDmPBatffjBFnwycLeIga9bxEAffRPouhHsXjIVrhRGySzkB-n6eiVkL8fdhSXldq-dH7OBqprjxzHhc091uqnIe3hcmPEQ3jPDgmDUo"/>
+<img alt="Intent processing neural routing 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/engine-intent-router.png"/>
 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 font-display text-xs font-bold text-[#60A5FA] shadow-sm">03</span>
 <div className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#0055FD]/40 text-[#60A5FA] flex items-center justify-center shadow-sm">
 <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"></circle><circle cx="6" cy="6" r="3"></circle><path d="M13 6h3a2 2 0 0 1 2 2v7"></path><line x1="6" x2="6" y1="9" y2="21"></line></svg>
@@ -523,7 +523,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[290px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#818CF8]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(79,70,229,0.2)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Local LLM AI response processor 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrCmTP_oaHxfbN0xezMU9h-xj3EFgcj6o1EP5F5HRP6fshq7wZhnblr0Tk-g1A5SchIxLkac79yxwGf8vPWkTukScqLBhl8jjdntdnxSepw_vrZmjb1Mky6aLargbBwsPdZIsnzk7qTP7dOzDVg1FuCHzat9OIcLZnfq7x4ur3AUKUZDNK1CP9dF7d0kspShXu55l6t32bdIm3dgnXUyOIXgKhnX3szEwg7Id3fh5ZSVyQd6faTEZisRWA"/>
+<img alt="Local LLM AI response processor 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/engine-local-llm.png"/>
 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#818CF8]/40 font-display text-xs font-bold text-[#818CF8] shadow-sm">04</span>
 <div className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#818CF8]/40 text-[#818CF8] flex items-center justify-center shadow-sm">
 <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><rect height="16" rx="2" width="16" x="4" y="4"></rect><rect height="6" width="6" x="9" y="9"></rect></svg>
@@ -536,7 +536,7 @@ export default function HomePage() {
 </div>
 <div className="group w-[290px] shrink-0 snap-start rounded-2xl bg-[#10192D] border border-[#1E293B] hover:border-[#34D399]/70 shadow-[0_8px_24px_rgba(0,0,0,0.3)] hover:shadow-[0_14px_34px_rgba(5,150,105,0.2)] hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
 <div className="relative aspect-[16/9] overflow-hidden bg-[#0B1220] border-b border-[#1E293B]">
-<img alt="Kokoro TTS voice output acoustic emitter 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida/ALJJyrAq9ln19Jh6DXjpY6Rel3HQ0y5k0XO5WGeeRIihBzRq_4Os7XxG0-ceojJkoRg3NSomtKb-XvRAgkLx3qbguTS21UIiP8D7rp1pxg_yWKlf_soJCqJATSVtSpJ88Ct78pUi07Aw5FyXCJ8CpP7K2VtVJghs8V1skzTSxfrjjxCD-XlNsPmKbd-wMjnfJWFNalQ_oXyH4AO0o7AmDL9PkQpIAe0Gwmz0ebL62po0DP4OLsOrzmRPizrbiBw"/>
+<img alt="Kokoro TTS voice output acoustic emitter 3D render" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="/images/engine-kokoro-tts.png"/>
 <span className="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#34D399]/40 font-display text-xs font-bold text-[#34D399] shadow-sm">05</span>
 <div className="absolute top-3 right-3 w-8 h-8 rounded-lg bg-[#0B1220]/90 backdrop-blur-md border border-[#34D399]/40 text-[#34D399] flex items-center justify-center shadow-sm">
 <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
